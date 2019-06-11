@@ -4,4 +4,4 @@ To reserve rooms controlled by the CCF, use the Outlook Calendar or simply email
 
 For instructions on how to use the Outlook Calendar, check out the instructional video on our MyMediasite account - Outlook Calendar Tutorial.
 
-To reserve a classroom, use FIU’s 25Live system
+To reserve a classroom, use FIU’s 25Live system.

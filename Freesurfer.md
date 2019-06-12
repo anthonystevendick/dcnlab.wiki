@@ -18,3 +18,18 @@ Then, set the environment variable to the current directory.
 * For bash: export SUBJECTS_DIR=${PWD}
 * For tcsh: setenv SUBJECTS_DIR ${PWD}
 
+**Open Freeview**
+
+You can open Freeview by typing `freeview` and then using the GUI. However, it is recommended to load the views you want from the command line:
+
+* Example
+
+`freeview -v 1131887/mri/brainmask.mgz \
+1131887/mri/wm.mgz:colormap=heat:opacity=0.27 \
+-f 1131887/surf/lh.white:edgecolor=black \
+1131887/surf/lh.pial:edgecolor=yellow \
+1131887/surf/rh.white:edgecolor=black \
+1131887/surf/rh.pial:edgecolor=yellow \
+1131887/surf/rh.inflated:visible=0 \
+1131887/surf/lh.inflated:visible=1`
+

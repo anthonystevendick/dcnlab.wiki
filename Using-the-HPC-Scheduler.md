@@ -13,10 +13,10 @@ To use Slurm,
 `srun -J myjobname -c #CORE -e ERROR_FILE -o OUTPUT_FILE -q PQ_dcnlab -p investor my_command_line_arguments`
 
 * Using a script:
-> 
 
-#!/bin/bash 
-#---Number of core
+```
+#!/bin/bash
+#---Number of core 
 #SBATCH -c 1
 
 #---Job's name in LSF system
@@ -48,7 +48,7 @@ module load afni
 ##########################################################
 
 echo "hello world!"> 
-`
+```
 
 
 

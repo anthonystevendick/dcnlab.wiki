@@ -31,5 +31,6 @@ You can open Freeview by typing `freeview` and then using the GUI. However, it i
 1131887/surf/rh.white:edgecolor=black \
 1131887/surf/rh.pial:edgecolor=yellow \
 1131887/surf/rh.inflated:visible=0 \
-1131887/surf/lh.inflated:visible=1```
+1131887/surf/lh.inflated:visible=1
+```
 

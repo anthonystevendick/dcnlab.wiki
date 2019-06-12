@@ -13,7 +13,6 @@ Next, you need to set the subjects directory. This is the directory containing t
 
 * Example: Change directory to the directory you want. e.g., cd /home/data/dcnlab/AHEAD/freesurfer_v6
 Then, set the environment variable to the current directory.
-
-For bash: export SUBJECTS_DIR=${PWD}
-For tcsh: setenv SUBJECTS_DIR ${PWD}
+* For bash: export SUBJECTS_DIR=${PWD}
+* For tcsh: setenv SUBJECTS_DIR ${PWD}
 

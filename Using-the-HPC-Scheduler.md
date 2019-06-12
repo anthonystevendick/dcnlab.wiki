@@ -13,8 +13,9 @@ To use Slurm,
 `srun -J myjobname -c #CORE -e ERROR_FILE -o OUTPUT_FILE -q PQ_dcnlab -p investor my_command_line_arguments`
 
 * Using a script:
+> 
 
-`#!/bin/bash 
+#!/bin/bash 
 #---Number of core
 #SBATCH -c 1
 
@@ -46,7 +47,7 @@ module load afni
 ##########################################################
 ##########################################################
 
-echo "hello world!"
+echo "hello world!"> 
 `
 
 

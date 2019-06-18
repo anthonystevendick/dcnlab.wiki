@@ -163,19 +163,18 @@ import shutil
 import subprocess
 from glob import glob
 
-workdir = '/scratch/adick/fmriprep/dset/'
+workdir = '/scratch/adick/aheadfmriprep/dset/'
 for z_file in sorted(glob(op.join(workdir, 'sub-*'))):
-        print(z_file)
-        zid = op.basename(z_file)
-        _, subject, = zid.split("-")
-        print(subject)
-        print("Start script!")
-
-        template_job = "/home/data/dcnlab/AHEAD/sub_templates/freesurfer_template.sub"
+    print(z_file)
+    zid = op.basename(z_file)
+    _, subject, = zid.split("-")
+    print(subject)
+    print("Start script!")
+    template_job = "/scratch/adick/fsjobs/freesurfer_template.sub"
     subj_job = '/scratch/adick/fsjobs/{0}_freesurfer_AHEAD.sub'.format(subject)
-        with open(template_job, 'r') as fo:
+    with open(template_job, 'r') as fo:
         text = fo.read()
-    text = text.replace('subject', subject)
+        text = text.replace('subject', subject)
     with open(subj_job, 'w') as fo:
         fo.write(text)
         os.chmod(subj_job, 0o775)
@@ -192,10 +191,10 @@ e.g., freesurfer_template.sub
 ##SBATCH -J subject
 #
 ##---Error file
-##SBATCH -e /home/data/dcnlab/AHEAD/error/freesurfer_err_subject
+#SBATCH -e /home/data/dcnlab/AHEAD/error/freesurfer_err_subject
 #
 ##---Output file
-##SBATCH -o /home/data/dcnlab/AHEAD/out/freesurfer_out_subject
+#SBATCH -o /home/data/dcnlab/AHEAD/out/freesurfer_out_subject
 #
 ##---Queue name
 ##SBATCH -q pq_dcn

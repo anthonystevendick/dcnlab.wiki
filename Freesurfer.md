@@ -11,7 +11,8 @@ To use Freesurfer on the HPC, you first have to log into the [Visualization Node
 
 **Next, you need to set the subjects directory. This is the directory containing the subject folders.**
 
-* Example: Change directory to the directory you want. e.g., cd /home/data/dcnlab/AHEAD/freesurfer_v6.
+* Example: Change directory to the directory you want. e.g., cd /home/data/dcnlab/AHEAD/freesurfer_v6 or 
+cd /scratch/adick/tutorial
 
 Then, set the environment variable to the current directory.
 
@@ -24,13 +25,13 @@ You can open Freeview by typing `freeview` and then using the GUI. However, it i
 
 * Example
 
-```freeview -v 1131887/mri/brainmask.mgz \
-1131887/mri/wm.mgz:colormap=heat:opacity=0.27 \
--f 1131887/surf/lh.white:edgecolor=black \
-1131887/surf/lh.pial:edgecolor=yellow \
-1131887/surf/rh.white:edgecolor=black \
-1131887/surf/rh.pial:edgecolor=yellow \
-1131887/surf/rh.inflated:visible=0 \
-1131887/surf/lh.inflated:visible=1
+```freeview -v 4150694/mri/brainmask.mgz \
+4150694/mri/wm.mgz:colormap=heat:opacity=0.27 \
+-f 4150694/surf/lh.white:edgecolor=black \
+4150694/surf/lh.pial:edgecolor=yellow \
+4150694/surf/rh.white:edgecolor=black \
+4150694/surf/rh.pial:edgecolor=yellow \
+4150694/surf/rh.inflated:visible=0 \
+4150694/surf/lh.inflated:visible=1
 ```
 

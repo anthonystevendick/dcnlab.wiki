@@ -25,7 +25,8 @@ You can open Freeview by typing `freeview` and then using the GUI. However, it i
 
 * Example
 
-```freeview -v 4150694/mri/brainmask.mgz \
+```
+freeview -v 4150694/mri/brainmask.mgz \
 4150694/mri/wm.mgz:colormap=heat:opacity=0.27 \
 -f 4150694/surf/lh.white:edgecolor=black \
 4150694/surf/lh.pial:edgecolor=yellow \

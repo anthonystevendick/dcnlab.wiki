@@ -14,7 +14,6 @@ echo $ses
 workdir=$3
 #workdir=/home/data/dcnlab/AHEAD/dset
 echo $workdir
-module add miniconda/2.7
 MODULESHOME=/home/share/Modules/3.2.10
 . $MODULESHOME/../global/profile.modules
 

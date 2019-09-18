@@ -193,8 +193,6 @@ gunzip sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.nii.gz
 
 echo "Generate DSIStudio Maps After TopUp"
 
-echo "dsi_studio --action=src --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.nii --bval=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvals --bvec=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvecs --output=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.src.gz"
-
 dsi_studio --action=src --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.nii --bval=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvals --bvec=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvecs --output=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.src.gz
 
 #Run DSIStudio Reconstruction using GQI
@@ -202,5 +200,6 @@ dsi_studio --action=src --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short
 dsi_studio --action=rec --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.src.gz --method=4 --param0=1.25
 
 #Run DSIStudio Reconstruction using DTI
+
 dsi_studio --action=rec --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC_topup.src.gz --method=1
 

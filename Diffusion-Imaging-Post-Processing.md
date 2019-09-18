@@ -6,10 +6,13 @@
 
 ```#!/bin/bash
 sub=$1
+#sub=4152024
 echo $sub
 ses=$2
+#ses=S1
 echo $ses
 workdir=$3
+#workdir=/home/data/dcnlab/AHEAD/dset
 echo $workdir
 module add miniconda/2.7
 TORTDIR=/home/applications/tortoise/3.1.1/DIFFPREPV311/bin/bin

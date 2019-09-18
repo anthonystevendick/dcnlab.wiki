@@ -168,6 +168,8 @@ bash qa_dti_v4.sh $newworkdir/dwi/dwi_preproc/sub-"$sub"_ses-"$ses"_run-"$run"_d
 
 echo "Generate DSIStudio Maps"
 
+cd $newworkdir/dwi/dwi_preproc/sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_proc
+
 dsi_studio --action=src --source=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.nii --bval=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvals --bvec=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.bvecs --output=sub-"$sub"_ses-"$ses"_run-"$run"_dwi_QCed_short_DMC.src.gz
 
 #Run DSIStudio Reconstruction using GQI

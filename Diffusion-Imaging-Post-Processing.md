@@ -15,6 +15,16 @@ workdir=$3
 #workdir=/home/data/dcnlab/AHEAD/dset
 echo $workdir
 module add miniconda/2.7
+MODULESHOME=/home/share/Modules/3.2.10
+. $MODULESHOME/../global/profile.modules
+
+module add miniconda/2.7
+module load slicer/4.8.1
+module load dtiprep/1.2.4
+module load tortoise/3.1.1
+module load afni/17.3.06
+module load dsistudio/1.0
+module load fsl/5.0.8
 TORTDIR=/home/applications/tortoise/3.1.1/DIFFPREPV311/bin/bin
 DRBUDDIDIR=/home/applications/tortoise/3.1.1/DRBUDDIV311/bin
 SLICERDIR='/home/applications/slicer/4.8.1/lib/Slicer-4.8/cli-modules'

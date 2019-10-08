@@ -131,3 +131,31 @@ cp $workdir/dset/sub-$sub/ses-S1/anat/sub-"$sub"_ses-S1_T1w.nii.gz ./
 
 echo "The atlas script has completed"
 ```
+
+Step 5: Write your python script. The text below goes in a file called lausanne_AHEAD.py.
+
+```
+import os
+import os.path as op
+import shutil
+import subprocess
+from glob import glob
+
+with open("/home/data/dcnlab/AHEAD/scripts/subject.txt", "r") as f:
+    data = f.read().splitlines()
+    for subject in data:
+        print(subject)
+        print("Start script!")
+        template_job = "/scratch/adick/lausanne_jobs/lausanne_slurm_jobs.sub"
+        subj_job = '/scratch/adick/lausanne_jobs/{0}_lausanne_AHEAD.sub'.format(subject)
+        print(subj_job)
+        with open(template_job, 'r') as fo:
+            text = fo.read()
+            text = text.replace('subject', subject)
+        with open(subj_job, 'w') as fo:
+            fo.write(text)
+            os.chmod(subj_job, 0o775)
+        subprocess.call('sbatch {0}'.format(subj_job), shell=True)
+```
+
+Step 6: Call the python file: python lausanne_AHEAD.py

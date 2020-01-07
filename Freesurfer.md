@@ -1,6 +1,6 @@
 # Using Freesurfer on the HPC
 
-To use Freesurfer on the HPC, you first have to log into the [Visualization Node](https://hpcportal.fiu.edu/enginframe/vdi/vdi.xml?_uri=//vdi/login).
+To use Freesurfer on the HPC, you first have to log into the [Visualization Node](https://hpcportal.fiu.edu/session/).
 
 **Next, you need to load the module.**
 * Example: module load freesurfer/dcnlab
